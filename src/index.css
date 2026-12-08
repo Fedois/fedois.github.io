@@ -226,85 +226,90 @@ footer{
     color: var(--secondary) !important;
 }
 
+
 /* LINKTREE */
 .linktree-page {
-  background-color: #f7f5f0;
-  color: #242424;
+  background: linear-gradient(145deg, #e8f5e9 0%, #d0f0d4 50%, #c1e8cc 100%);
+  color: #173b2b;
   display: flex;
   align-items: center;
+  min-height: 100vh;
 }
 
 .linktree-avatar {
-  width: 85px;
+  width: 100%;
   height: 85px;
-  border-radius: 50%;
-  background-color: #252525;
+  border-radius: 5px;
+  background: linear-gradient(135deg, #087f5b, #20a879);
   color: #fff;
   display: flex;
   align-items: center;
   justify-content: center;
   font-size: 30px;
+  box-shadow: 0 6px 20px rgba(8, 127, 91, 0.2);
 }
 
 .linktree-eyebrow {
   font-size: 11px;
   letter-spacing: 3px;
-  color: #9a8060;
-  font-weight: 600;
+  color: #16835d;
+  font-weight: 700;
+  text-transform: uppercase;
 }
 
 .linktree-title {
   font-family: Georgia, serif;
   font-size: clamp(30px, 6vw, 42px);
   font-weight: 400;
+  color: #174b35;
 }
 
 .linktree-description {
   max-width: 390px;
-  color: #777;
+  color: #527362;
   font-size: 14px;
   line-height: 1.8;
 }
 
 /* Link cards */
 .linktree-card {
-  background-color: #fff;
-  border: 1px solid #eae7e0;
+  background-color: rgba(255, 255, 255, 0.92);
+  border: 1px solid #d5e9dc;
   border-radius: 13px;
-  color: #242424;
+  color: #173b2b;
   min-height: 82px;
   transition: all 0.25s ease;
 }
 
 .linktree-card:hover {
   transform: translateY(-3px);
-  border-color: #b7a187;
-  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.06);
-  color: #242424;
+  border-color: #20a879;
+  box-shadow: 0 8px 25px rgba(8, 127, 91, 0.12);
+  color: #173b2b;
 }
 
 .linktree-icon {
   width: 45px;
   height: 45px;
   border-radius: 10px;
-  background-color: #f4f0e9;
-  color: #927956;
+  background-color: #e4f3e9;
+  color: #087f5b;
   font-size: 19px;
 }
 
 .linktree-card-title {
   font-size: 15px;
   font-weight: 600;
+  color: #174b35;
 }
 
 .linktree-card-description {
   font-size: 12px;
-  color: #888;
+  color: #718b7b;
   line-height: 1.5;
 }
 
 .linktree-arrow {
-  color: #aaa;
+  color: #20a879;
   font-size: 13px;
 }
-

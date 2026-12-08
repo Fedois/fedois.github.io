@@ -15,7 +15,7 @@ export default function Linktree() {
     },
     {
       title: "Il progetto su GitHub",
-      description: "Esplora il codice sorgente e lo sviluppo del prototip",
+      description: "Esplora il codice sorgente e lo sviluppo del prototipo",
       icon: "fa-brands fa-github",
       url: "https://github.com/Fedois/project-work",
     },
@@ -36,7 +36,7 @@ export default function Linktree() {
             <header className="text-center">
 
               <div className="linktree-avatar mx-auto mb-4">
-                <img src="/img/profile_garda.jpg" style={{ width: "100%", height: "100%" }} alt="Avatar" className="rounded-circle" />
+                <img src="/img/profile_garda.jpg" style={{ width: "100%", height: "100%" }} alt="Avatar" />
               </div>
 
               <h1 className="linktree-title mb-3">
