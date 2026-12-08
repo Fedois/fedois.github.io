@@ -225,3 +225,86 @@ footer{
 .footer-text{
     color: var(--secondary) !important;
 }
+
+/* LINKTREE */
+.linktree-page {
+  background-color: #f7f5f0;
+  color: #242424;
+  display: flex;
+  align-items: center;
+}
+
+.linktree-avatar {
+  width: 85px;
+  height: 85px;
+  border-radius: 50%;
+  background-color: #252525;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 30px;
+}
+
+.linktree-eyebrow {
+  font-size: 11px;
+  letter-spacing: 3px;
+  color: #9a8060;
+  font-weight: 600;
+}
+
+.linktree-title {
+  font-family: Georgia, serif;
+  font-size: clamp(30px, 6vw, 42px);
+  font-weight: 400;
+}
+
+.linktree-description {
+  max-width: 390px;
+  color: #777;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+/* Link cards */
+.linktree-card {
+  background-color: #fff;
+  border: 1px solid #eae7e0;
+  border-radius: 13px;
+  color: #242424;
+  min-height: 82px;
+  transition: all 0.25s ease;
+}
+
+.linktree-card:hover {
+  transform: translateY(-3px);
+  border-color: #b7a187;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.06);
+  color: #242424;
+}
+
+.linktree-icon {
+  width: 45px;
+  height: 45px;
+  border-radius: 10px;
+  background-color: #f4f0e9;
+  color: #927956;
+  font-size: 19px;
+}
+
+.linktree-card-title {
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.linktree-card-description {
+  font-size: 12px;
+  color: #888;
+  line-height: 1.5;
+}
+
+.linktree-arrow {
+  color: #aaa;
+  font-size: 13px;
+}
+

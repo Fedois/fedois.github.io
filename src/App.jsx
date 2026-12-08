@@ -1,13 +1,9 @@
 import { useEffect } from 'react'
-import Header from './components/Header'
-import NavBar from './components/Navbar';
-import About from './components/About';
-import Skills from './components/Skills';
-import Projects from './components/Projects';
-import Contacts from './components/Contacts';
-import Footer from './components/Footer';
+import Home from './pages/home/Home';
+import Linktree from './pages/linktree/Linktree';
 import Aos from 'aos'
 import "aos/dist/aos.css";
+import { BrowserRouter, Routes, Route } from "react-router";
 
 function App() {
   useEffect(() => {
@@ -15,23 +11,12 @@ function App() {
   }, [])
 
   return (
-    <>
-      <NavBar />
-      <Header />
-      <main className="position-relative rounded-top-5" style={{ top: '-30px' }}>
-            <div className="direction fs-1 position-relative">
-                <a href="#about-me" className="arrow position-absolute position-absolute start-50 translate-middle mt-1">
-                    <i className="fa-solid fa-chevron-up"></i>
-                </a>
-            </div>
-
-            <About />
-            <Skills />
-            <Projects />
-            <Contacts />
-      </main>
-      <Footer />
-    </>
+    <BrowserRouter>
+      <Routes>
+        <Route path="/" element={<Home />} />
+        <Route path="/linktree" element={<Linktree />} />
+      </Routes>
+    </BrowserRouter>
   )
 }
 
