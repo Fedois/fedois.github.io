@@ -27,7 +27,7 @@ export default function Linktree() {
   ];
 
   return (
-    <main className="linktree-page min-vh-100 py-5">
+    <main className="linktree-page py-5">
       <div className="container">
         <div className="row justify-content-center">
           <div className="col-12 col-md-8 col-lg-6">
@@ -44,7 +44,7 @@ export default function Linktree() {
               </h1>
 
               <p className="linktree-description mx-auto">
-                Un piccolo spazio digitale per raccogliere tutto ciò che mi ha portato fin qui.
+                Un piccolo spazio digitale per celebrare questo traguardo e custodire i ricordi di una giornata speciale.
               </p>
 
             </header>
