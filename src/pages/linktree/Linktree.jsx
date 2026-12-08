@@ -19,10 +19,15 @@ export default function Linktree() {
       icon: "fa-brands fa-github",
       url: "https://github.com/Fedois/project-work",
     },
+    { title: "Condividi i tuoi ricordi", 
+      description: "Hai scattato qualche foto durante la laurea? Aggiungila all'album e rendi speciale questo ricordo!", 
+      icon: "fa-solid fa-camera", 
+      url: "https://photos.app.goo.gl/HuCqbxCi8TTykhss9" 
+    },
   ];
 
   return (
-    <main className="linktree-page vh-100">
+    <main className="linktree-page min-vh-100 py-5">
       <div className="container">
         <div className="row justify-content-center">
           <div className="col-12 col-md-8 col-lg-6">

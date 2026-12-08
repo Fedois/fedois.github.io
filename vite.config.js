@@ -11,7 +11,7 @@ export default defineConfig({
     rollupOptions: {
       input: {
         main: `${root}index.html`,
-        linktree: `${root}linktree/index.html`
+        linktree: `${root}linktree/index.html` // aggiunto linktree senza react-router perchè github pages non lo supporta, ma solo siti statici
       }
     }
   }
