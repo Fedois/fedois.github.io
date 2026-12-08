@@ -3,19 +3,19 @@ export default function Linktree() {
   const links = [
     {
       title: "La mia tesi di laurea",
-      description: "Il lavoro di ricerca e progettazione che ha segnato questo percorso",
+      description: "Scopri il progetto, le idee e il lavoro che hanno dato forma a questo percorso",
       icon: "fa-solid fa-graduation-cap",
       url: "./tesi.pdf",
     },
     {
       title: "Scopri Hubiblio",
-      description: "Prova il prototipo online sviluppato per la mia tesi",
-      icon: "fa-solid fa-laptop-code",
+      description: "Esplora il prototipo funzionante realizzato per la mia tesi",
+      icon: "fa-solid fa-laptop",
       url: "https://hubiblio.netlify.app",
     },
     {
       title: "Il progetto su GitHub",
-      description: "Esplora il codice sorgente e lo sviluppo del prototipo",
+      description: "Dai uno sguardo al codice sorgente e a come è stato sviluppato il progetto",
       icon: "fa-brands fa-github",
       url: "https://github.com/Fedois/project-work",
     },
@@ -36,7 +36,7 @@ export default function Linktree() {
             <header className="text-center">
 
               <div className="linktree-avatar mx-auto mb-4">
-                <img src="/img/profile_garda.jpg" style={{ width: "100%", height: "100%" }} alt="Avatar" />
+                <img src="/img/profile.png" alt="Avatar" />
               </div>
 
               <h1 className="linktree-title mb-3">
