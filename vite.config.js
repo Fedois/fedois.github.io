@@ -8,7 +8,6 @@ export default defineConfig({
   plugins: [react()],
   base: '/',
   build: {
-    outDir: 'docs',
     rollupOptions: {
       input: {
         main: `${root}index.html`,

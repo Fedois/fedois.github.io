@@ -31,7 +31,7 @@ export default function Linktree() {
             <header className="text-center">
 
               <div className="linktree-avatar mx-auto mb-4">
-                <img src="img/profile_garda.jpg" style={{ width: "100%", height: "100%" }} alt="Avatar" className="rounded-circle" />
+                <img src="/img/profile_garda.jpg" style={{ width: "100%", height: "100%" }} alt="Avatar" className="rounded-circle" />
               </div>
 
               <h1 className="linktree-title mb-3">
