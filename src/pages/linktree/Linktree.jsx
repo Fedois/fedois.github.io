@@ -19,8 +19,9 @@ export default function Linktree() {
       icon: "fa-brands fa-github",
       url: "https://github.com/Fedois/project-work",
     },
-    { title: "Condividi i tuoi ricordi", 
-      description: "Hai scattato qualche foto durante la laurea? Aggiungila all'album e rendi speciale questo ricordo!", 
+    { 
+      title: "Condividi i tuoi ricordi", //quando laurea finirà: "I ricordi della laurea"
+      description: "Hai scattato qualche foto durante la laurea? Aggiungila all'album e rendi speciale questo ricordo!", // quando laurea finirà: "Rivivi i momenti più belli di questa giornata attraverso gli scatti condivisi"
       icon: "fa-solid fa-camera", 
       url: "https://photos.app.goo.gl/HuCqbxCi8TTykhss9" 
     },
@@ -35,11 +36,11 @@ export default function Linktree() {
             {/* HEADER */}
             <header className="text-center">
 
-              <div className="linktree-avatar mx-auto mb-4">
+              <div className="linktree-avatar mx-auto mb-1">
                 <img src="/img/profile.png" alt="Avatar" />
               </div>
 
-              <h1 className="linktree-title mb-3">
+              <h1 className="linktree-title mb-1">
                 Grazie per essere qui!
               </h1>
 
