@@ -26,7 +26,7 @@ function About(){
     }, [])
 
     const Card = (props) => (
-        <div className="w-50 p-3 text-center">
+        <div className="p-3 text-center">
             <p className="m-0 mb-1">
                 <strong>{props.title}</strong>
             </p>
@@ -63,8 +63,8 @@ function About(){
             <h2 data-aos="fade-up" data-aos-duration="1000" className="text-center mb-5" data-id="about-me">SU DI ME</h2>
 
             <div className="container d-flex align-items-center" >
-                <div className="info-me">
-                    <div className="mb-3 d-flex my-experiences" data-aos="fade-up" data-aos-duration="1000" >
+                <div>
+                    <div className="mb-3 row row-cols-1 row-cols-md-2" data-aos="fade-up" data-aos-duration="1000" >
                         <Card title="Esperienza" data={experiences}/>
                         <Card title="Educazione" data={educations} />
                     </div>
