@@ -71,21 +71,28 @@ function About(){
 
                     <p className="fs-5" data-aos="fade-up" data-aos-duration="1000">
                         Ciao, sono Federico, sviluppatore full stack con
-                        +{years} anni
-                        di esperienza nella progettazione di applicazioni
-                        web e sistemi backend. <br/><br/>Attualmente mi occupo
-                        di sviluppo backend con Ruby e il framework Ruby on
-                        Rails e React JS per il frontend. Mi sono occupato
-                        dello sviluppo di microservizi basati su Node.js e
-                        Python, e ho competenze anche in altri linguaggi e
-                        framework come Vue.js e PHP.<br/><br/>Sono inoltre
-                        Co-founder e Co-organizer di Rubycon Italy, la
-                        principale conferenza italiana dedicata alla
-                        community Ruby, per la quale ho contribuito allo
-                        sviluppo e alla gestione di esso.<br/><br/> Sul mio
-                        sito web puoi trovare una panoramica completa delle
-                        mie competenze e una selezione dei progetti che ho
-                        realizzato.
+                        +{years} anni di esperienza nella progettazione e nello sviluppo
+                        di applicazioni web e sistemi backend.
+                        <br/><br/>
+                        Nel corso della mia esperienza ho lavorato con diverse tecnologie,
+                        occupandomi principalmente di sviluppo backend con Ruby e Ruby on
+                        Rails e di frontend con React e TypeScript. Ho inoltre maturato
+                        esperienza nello sviluppo di microservizi con Node.js e Python,
+                        utilizzando anche strumenti e framework come Express.js,
+                        Next.js e PHP.
+                        <br/><br/>
+                        Mi interessa sviluppare soluzioni software moderne, scalabili e
+                        affidabili, curando sia l'architettura backend sia l'esperienza
+                        utente. Ho inoltre avuto modo di lavorare con servizi come Supabase
+                        e Stripe per l'integrazione di funzionalità backend e sistemi di
+                        pagamento.
+                        <br/><br/>
+                        Sono Co-founder e Co-organizer di Rubycon Italy, conferenza italiana
+                        dedicata alla community Ruby, per la quale contribuisco alle attività
+                        organizzative e allo sviluppo del progetto.
+                        <br/><br/>
+                        In questo sito puoi trovare una panoramica delle mie competenze,
+                        dei progetti realizzati e delle tecnologie con cui lavoro.
                     </p>
                 </div>
             </div>
