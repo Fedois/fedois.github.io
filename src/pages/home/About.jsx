@@ -64,7 +64,7 @@ function About(){
 
             <div className="container d-flex align-items-center" >
                 <div className="info-me">
-                    <div className="mb-3 my-clouds my-experiences" data-aos="fade-up" data-aos-duration="1000" >
+                    <div className="mb-3 d-flex my-experiences" data-aos="fade-up" data-aos-duration="1000" >
                         <Card title="Esperienza" data={experiences}/>
                         <Card title="Educazione" data={educations} />
                     </div>

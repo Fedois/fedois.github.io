@@ -167,9 +167,6 @@ main{
    opacity: 1 !important;
 }
 
-.my-clouds{
-    display: flex;
-}
 /* skills */
 .devicon{
     font-size: 2rem;
