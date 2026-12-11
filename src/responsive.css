@@ -137,7 +137,27 @@
     footer ul {
         text-align: end;
     }
-    
+
+    /* LINKTREE */
+    .dedication-section {
+        padding: 27px 15px;
+    }
+
+    .dedication-form {
+        padding: 18px 14px;
+    }
+
+    .dedication-heading h2 {
+        font-size: 1.45rem;
+    }
+
+    .dedication-carousel {
+        padding: 30px 18px 20px;
+    }
+
+    .dedication-quote {
+        font-size: 1.02rem;
+    }
 }
 /* small phone -> extra small phone */
 @media screen and (max-width: 450px){
