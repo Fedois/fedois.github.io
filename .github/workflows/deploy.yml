@@ -33,7 +33,24 @@ jobs:
         run: npm ci
 
       - name: Build
-        run: npm run build
+        run: |
+          echo "Controllo variabili..."
+
+          if [ -z "$VITE_SUPABASE_URL" ]; then
+            echo "URL NON PRESENTE"
+            exit 1
+          else
+            echo "URL PRESENTE"
+          fi
+
+          if [ -z "$VITE_SUPABASE_PUBLISHABLE_KEY" ]; then
+            echo "KEY NON PRESENTE"
+            exit 1
+          else
+            echo "KEY PRESENTE"
+          fi
+
+          npm run build
         env:
           VITE_SUPABASE_URL: ${{ secrets.VITE_SUPABASE_URL }}
           VITE_SUPABASE_PUBLISHABLE_KEY: ${{ secrets.VITE_SUPABASE_PUBLISHABLE_KEY }}
