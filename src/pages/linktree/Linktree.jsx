@@ -172,9 +172,7 @@ export default function Linktree() {
                 <h2>Lascia una dedica</h2>
 
                 <p>
-                  Ogni percorso è più bello grazie alle persone che ne fanno
-                  parte. Lascia un pensiero, un augurio o un ricordo da
-                  conservare nel tempo.
+                  Un piccolo pensiero può diventare un ricordo prezioso
                 </p>
               </div>
 
@@ -258,7 +256,7 @@ export default function Linktree() {
             <section className="dedications-wall mt-5">
               <div className="text-center mb-4">
                 <h1 className="linktree-title fs-2">
-                  Le dediche di chi ha condiviso questo percorso <i className="fa-solid fa-heart"></i>
+                  Le vostre dediche <i className="fa-solid fa-heart"></i>
                 </h1>
               </div>
 
@@ -311,8 +309,7 @@ export default function Linktree() {
                   <i className="fa-regular fa-envelope-open"></i>
                   <h3>La prima dedica potrebbe essere la tua!</h3>
                   <p>
-                    Lascia un pensiero speciale e inaugura questo piccolo
-                    spazio di ricordi.
+                    Qualcuno dovrà pur rompere il ghiaccio… perché non proprio tu?
                   </p>
                 </div>
               )}
