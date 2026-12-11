@@ -78,6 +78,11 @@ export default function Linktree() {
       return;
     }
 
+    if (dedications.find((d) => d.name === cleanName)) {
+        setErrorMessage("Esiste già una dedica con questo nome.");
+        return;
+    }
+
     setLoading(true);
 
     const { error } = await supabase.from("Dedication").insert([
