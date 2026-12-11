@@ -54,7 +54,7 @@ export default function Linktree() {
   }, [dedications.length, currentIndex]);
 
   const getDedications = async () => {
-    const { data, error } = await supabase.from("dedication").select("*").order("created_at", { ascending: false });
+    const { data, error } = await supabase.from("Dedication").select("*").order("created_at", { ascending: false });
 
     if (error) {
       console.error("Errore nel recupero delle dediche:", error);
@@ -80,7 +80,7 @@ export default function Linktree() {
 
     setLoading(true);
 
-    const { error } = await supabase.from("dedication").insert([
+    const { error } = await supabase.from("Dedication").insert([
       {
         name: cleanName,
         comment: cleanComment,
