@@ -355,16 +355,6 @@ footer{
   font-size: 19px;
 }
 
-.dedication-eyebrow {
-  display: block;
-  margin-bottom: 8px;
-  color: #547a62;
-  font-size: 0.72rem;
-  font-weight: 700;
-  letter-spacing: 2px;
-  text-transform: uppercase;
-}
-
 .dedication-heading h2,
 .dedications-wall-title {
   color: #174b35;
@@ -390,6 +380,12 @@ footer{
   border: 1px solid #d5e2d7;
   border-radius: 18px;
   box-shadow: 0 4px 15px rgba(23, 75, 53, 0.03);
+}
+
+/* Evita lo zoom automatico su iPhone quando si selezionano i campi */
+.dedication-form input,
+.dedication-form textarea {
+  font-size: 16px !important;
 }
 
 .dedication-form .form-label {
@@ -566,8 +562,8 @@ footer{
 }
 
 .dedication-author-avatar {
-  width: 34px;
-  height: 34px;
+  min-width: 34px;
+  min-height: 34px;
   display: flex;
   align-items: center;
   justify-content: center;

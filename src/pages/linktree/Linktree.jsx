@@ -36,9 +36,8 @@ export default function Linktree() {
       url: "https://github.com/Fedois/project-work",
     },
     {
-      title: "Condividi i tuoi ricordi",
-      description:
-        "Hai scattato qualche foto durante la laurea? Aggiungila all'album e rendi speciale questo ricordo!",
+      title: "Condividi i tuoi ricordi", //quando laurea finirà: "I ricordi della laurea"
+      description: "Hai scattato qualche foto durante la laurea? Aggiungila all'album e rendi speciale questo ricordo!", // quando laurea finirà: "Rivivi i momenti più belli di questa giornata attraverso gli scatti condivisi"
       icon: "fa-solid fa-camera",
       url: "https://photos.app.goo.gl/HuCqbxCi8TTykhss9",
     },
@@ -163,16 +162,12 @@ export default function Linktree() {
               ))}
             </section>
 
-            {/* DEDICATION FORM */}
+            {/* DEDICATION FORM (togliere/commentare forse quando laurea finirà)*/}
             <section className="dedication-section mt-5">
               <div className="dedication-heading text-center">
                 <div className="dedication-heading-icon">
                   <i className="fa-solid fa-heart"></i>
                 </div>
-
-                <span className="dedication-eyebrow">
-                  Un ricordo da custodire
-                </span>
 
                 <h2>Lascia una dedica</h2>
 
@@ -262,17 +257,9 @@ export default function Linktree() {
             {/* DEDICATIONS CAROUSEL */}
             <section className="dedications-wall mt-5">
               <div className="text-center mb-4">
-                <span className="dedication-eyebrow">
-                  Parole che restano
-                </span>
-
-                <h2 className="dedications-wall-title">
-                  Un pensiero speciale ❤️
-                </h2>
-
-                <p className="dedications-wall-description">
-                  I messaggi di chi ha condiviso questo percorso.
-                </p>
+                <h1 className="linktree-title fs-2">
+                  Le dediche di chi ha condiviso questo percorso <i className="fa-solid fa-heart"></i>
+                </h1>
               </div>
 
               {dedications.length > 0 ? (
