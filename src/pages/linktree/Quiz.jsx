@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useEffect, useState } from "react";
 
 const questions = [
   {
@@ -67,18 +67,21 @@ export default function Quiz() {
   const [currentQuestion, setCurrentQuestion] = useState(0);
   const [selectedAnswer, setSelectedAnswer] = useState(null);
   const [score, setScore] = useState(0);
+  const [lastScore, setLastScore] = useState(0)
   const [finished, setFinished] = useState(false);
 
   const question = questions[currentQuestion];
   const progress = ((currentQuestion + 1) / questions.length) * 100;
 
-  const handleAnswer = (index) => {
-    setSelectedAnswer(index);
-  };
+  useEffect(() => {
+    setLastScore(localStorage.getItem('quizScore') || 0)
+  }, [])
 
   const nextQuestion = () => {
+    let newScore = score
     if (selectedAnswer === question.correct) {
-      setScore((prev) => prev + 1);
+      newScore += 1
+      setScore(newScore);
     }
 
     if (currentQuestion + 1 < questions.length) {
@@ -86,6 +89,7 @@ export default function Quiz() {
       setSelectedAnswer(null);
     } else {
       setFinished(true);
+      localStorage.setItem('quizScore', newScore)
     }
   };
 
@@ -143,7 +147,7 @@ export default function Quiz() {
           {/* PROGRESSO */}
           <div className="d-flex justify-content-between align-items-center mb-2">
             <small style={{ color: "#888197" }}>
-              DOMANDA {currentQuestion + 1} DI {questions.length}
+              DOMANDA {currentQuestion + 1} DI {questions.length} (ultimo score: {lastScore}/{questions.length})
             </small>
           </div>
 
@@ -188,7 +192,7 @@ export default function Quiz() {
                 <button
                   key={index}
                   type="button"
-                  onClick={() => handleAnswer(index)}
+                  onClick={() => setSelectedAnswer(index)}
                   className="text-start rounded-3 p-3"
                   style={{
                     background,
