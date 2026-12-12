@@ -73,16 +73,14 @@ export default function Quiz() {
   const progress = ((currentQuestion + 1) / questions.length) * 100;
 
   const handleAnswer = (index) => {
-    if (selectedAnswer !== null) return;
-
     setSelectedAnswer(index);
-
-    if (index === question.correct) {
-      setScore((prev) => prev + 1);
-    }
   };
 
   const nextQuestion = () => {
+    if (selectedAnswer === question.correct) {
+      setScore((prev) => prev + 1);
+    }
+
     if (currentQuestion + 1 < questions.length) {
       setCurrentQuestion((prev) => prev + 1);
       setSelectedAnswer(null);
@@ -190,7 +188,6 @@ export default function Quiz() {
                 <button
                   key={index}
                   type="button"
-                  disabled={answered}
                   onClick={() => handleAnswer(index)}
                   className="text-start rounded-3 p-3"
                   style={{
@@ -221,24 +218,23 @@ export default function Quiz() {
           </div>
 
           {/* FEEDBACK E PROSSIMA DOMANDA */}
-          {selectedAnswer !== null && (
-            <div className="mt-4">
-              <button
-                type="button"
-                onClick={nextQuestion}
-                className="btn w-100 rounded-3 fw-semibold py-2 text-white"
-                style={{
-                  background: "linear-gradient(90deg, #285d40, #477b5c)",
-                  border: "none",
-                }}
-              >
-                {currentQuestion + 1 === questions.length
-                  ? "Scopri il risultato"
-                  : "Prossima domanda"}
-                <i className="fa-solid fa-arrow-right ms-2"></i>
-              </button>
-            </div>
-          )}
+          <div className="mt-4">
+            <button
+              type="button"
+              onClick={nextQuestion}
+              className="btn w-100 rounded-3 fw-semibold py-2 text-white"
+              disabled={selectedAnswer === null}
+              style={{
+                background: "linear-gradient(90deg, #285d40, #477b5c)",
+                border: "none",
+              }}
+            >
+              {currentQuestion + 1 === questions.length
+                ? "Scopri il risultato"
+                : "Prossima domanda"}
+              <i className="fa-solid fa-arrow-right ms-2"></i>
+            </button>
+          </div>
         </>
       ) : (
         /* RISULTATO FINALE */
