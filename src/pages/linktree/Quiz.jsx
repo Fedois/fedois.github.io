@@ -98,6 +98,7 @@ export default function Quiz() {
     setSelectedAnswer(null);
     setScore(0);
     setFinished(false);
+    setLastScore(localStorage.getItem('quizScore'))
   };
 
   const getResult = () => {
