@@ -244,7 +244,7 @@ export default function Quiz() {
         /* RISULTATO FINALE */
         <div className="text-center py-3">
           <div
-            className="rounded-4 p-4 my-4"
+            className="rounded-4 p-4"
             style={{
               background: "#edf3ee",
               border: "1px solid #d5e4d9",
@@ -262,18 +262,25 @@ export default function Quiz() {
             </p>
           </div>
 
-          <button
-            type="button"
-            onClick={restartQuiz}
-            className="btn w-100 rounded-3 fw-semibold py-2 text-white"
-            style={{
-              background: "linear-gradient(90deg, #285d40, #477b5c)",
-              border: "none",
-            }}
-          >
-            <i className="fa-solid fa-rotate-right me-2"></i>
-            Riprova
-          </button>
+          {score < 10 ? (
+            <button
+              type="button"
+              onClick={restartQuiz}
+              className="btn w-100 rounded-3 fw-semibold py-2 text-white mt-4"
+              style={{
+                background: "linear-gradient(90deg, #285d40, #477b5c)",
+                border: "none",
+              }}
+            >
+              <i className="fa-solid fa-rotate-right me-2"></i>
+              Riprova
+            </button>
+          ) : (
+            <p className="fw-semibold mt-3 mb-0" style={{ color: "#285d40" }}>
+              <i className="fa-solid fa-camera me-2"></i>
+              Complimenti! Hai vinto un premio! Fai uno screenshot di questo risultato e mostralo a Fede per ritirarlo! 🎁
+            </p>
+          )}
         </div>
       )}
     </div>
